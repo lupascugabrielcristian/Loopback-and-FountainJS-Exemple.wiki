@@ -1,5 +1,5 @@
-Prequisites:
-1.Loopback: use the command: npm i -g loopback-cli
+Prequisites: 
+* Loopback: use the command: npm i -g loopback-cli
 
 After git clone, to run the applications do the following steps:
 
