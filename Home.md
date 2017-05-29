@@ -1,3 +1,6 @@
+Prequisites:
+1.Loopback: use the command: npm i -g loopback-cli
+
 After git clone, to run the applications do the following steps:
 
 1. In API folder run the command `npm i` to install required dependencies
